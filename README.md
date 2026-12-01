@@ -29,7 +29,7 @@ Software developer focused on C#/.NET and desktop application development, with 
 
 Explore my pinned repositories for projects, architecture patterns, and development practices.
 
-### BuddyToolBox - .NET Developer Template
+### .NET Developer Template
 
 A modern .NET WPF application template featuring:
 
